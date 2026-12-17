@@ -2,7 +2,7 @@
   "name": "uuniq",
   "version": "1.3.26",
   "description": "Short yet unique IDs.",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "homepage": "https://github.com/keift/uuniq",
   "repository": "https://github.com/keift/uuniq",
   "scripts": {
