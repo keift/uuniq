@@ -1,4 +1,6 @@
 /.github
+/.gitignore
+/.npmignore
 /.prettierrc.json
 /assets
 /bun.lock
