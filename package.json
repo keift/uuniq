@@ -7,7 +7,7 @@
   "repository": "https://github.com/keift/uuniq",
   "scripts": {
     "tests": "bun check && bun run lint && bun test",
-    "release": "bun run --check ./scripts/release.ts",
+    "release": "bun run --check ./scripts/release_note.ts",
     "build": "tsdown",
     "lint": "eslint ./",
     "prettier": "prettier --write ./"
