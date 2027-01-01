@@ -15,11 +15,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Create release notes
-        run: sed -n "/^## /{ :loop; n; /^## /q; p; b loop; }" ./CHANGELOG.md | sed -z "s/^[[:space:]]*//; s/[[:space:]]*\$//" > ./RELEASE_NOTES.md
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: bun install
+
+      - name: Prepare the release
+        run: bun run release
 
       - name: Update release
         uses: softprops/action-gh-release@v3
         with:
           name: ${{ github.ref_name }}
-          body_path: ./RELEASE_NOTES.md
+          body_path: ./.github/RELEASE_NOTE.md

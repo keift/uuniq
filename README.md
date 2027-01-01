@@ -18,31 +18,19 @@
   <img src="https://img.shields.io/npm/unpacked-size/uuniq?label=size&color=00bc7d"/>
 </div>
 
-## Contents
-
-- [About](#about)
-- [Features](#features)
-- [Installation](#installation)
-- [Documentation](#documentation)
-  - [Tree](#tree)
-  - [Import](#import)
-  - [Constructors](#constructors)
-  - [Methods](#methods)
-  - [Types](#types)
-
 ## About
 
 Short yet unique IDs.
 
 ## Features
 
-- Short yet unique IDs
-- The possibility of collision is impossible
-- Suitable for distributed systems
-- Suitable for sorting and database indexes
-- Snowflake IDs can be generated, each one is timestamp based
-- Increment IDs can be generated, increasing each time they are generated
-- Symbolic IDs can be generated, similar to YouTube's video identities
+- Short yet unique IDs.
+- The possibility of collision is impossible.
+- Suitable for distributed systems.
+- Suitable for sorting and database indexes.
+- Snowflake IDs can be generated, each one is timestamp based.
+- Increment IDs can be generated, increasing each time they are generated.
+- Symbolic IDs can be generated, similar to YouTube's video identities.
 
 ## Installation
 

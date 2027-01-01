@@ -1,11 +1,15 @@
 /.github
+/.gitignore
+/.npmignore
 /.prettierrc.json
 /assets
 /bun.lock
 /bunfig.toml
 /CHANGELOG.md
+/CONTRIBUTING.md
 /eslint.config.ts
 /node_modules
+/scripts
 /src
 /tests
 /tsconfig.json
