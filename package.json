@@ -8,7 +8,6 @@
   "scripts": {
     "tests": "bun check && bun run lint && bun test",
     "release": "bun run --check ./scripts/release.ts",
-    "retouch": "bun run prettier",
     "build": "tsdown",
     "lint": "eslint ./",
     "prettier": "prettier --write ./"
